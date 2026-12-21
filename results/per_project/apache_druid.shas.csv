@@ -1,0 +1,2 @@
+project,slug,listed_sha,resolves_to,status,tests_matched,note
+apache_druid,apache/druid,5d043cefbc63c9d1e18936dcdd4426ceaaaed431,5d043cefbc63c9d1e18936dcdd4426ceaaaed431,ok,100,

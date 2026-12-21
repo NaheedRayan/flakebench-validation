@@ -1,0 +1,2 @@
+project,slug,listed_sha,resolves_to,status,tests_matched,note
+aosp-mirror_platform_frameworks_support,aosp-mirror/platform_frameworks_support,277b9d6d56ba5a21240710b27c6e431498392a08,277b9d6d56ba5a21240710b27c6e431498392a08,ok,100,

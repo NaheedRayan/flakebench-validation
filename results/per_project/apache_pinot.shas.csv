@@ -1,0 +1,2 @@
+project,slug,listed_sha,resolves_to,status,tests_matched,note
+apache_pinot,apache/pinot,12b106bb27013c3d845930e2c7a5c629b662f778,12b106bb27013c3d845930e2c7a5c629b662f778,ok,100,

@@ -1,0 +1,2 @@
+project,slug,listed_sha,resolves_to,status,tests_matched,note
+FasterXML_jackson-databind,FasterXML/jackson-databind,7ec49b14e982e82bb7eee49ddc85938e9e036578,7ec49b14e982e82bb7eee49ddc85938e9e036578,ok,32,

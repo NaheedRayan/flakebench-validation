@@ -1,0 +1,4 @@
+project,slug,listed_sha,resolves_to,status,tests_matched,note
+graylog2_graylog2-server,graylog2/graylog2-server,75c3ad5581dd1e8aead48174b218d619d32c0b2f,75c3ad5581dd1e8aead48174b218d619d32c0b2f,ok,101,
+graylog2_graylog2-server,graylog2/graylog2-server,ce9b5561c5e0ad4dd33321f6ad2e6ad97051d953,ce9b5561c5e0ad4dd33321f6ad2e6ad97051d953,ok,1,
+graylog2_graylog2-server,graylog2/graylog2-server,87d63f677759336987fbb21fd9c688235618e7bb,87d63f677759336987fbb21fd9c688235618e7bb,ok,67,

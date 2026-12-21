@@ -1,0 +1,4 @@
+project,slug,listed_sha,resolves_to,status,tests_matched,note
+apache_camel,apache/camel,a149852adc9fd6a8eb71d39edc1ff4736c881975,a149852adc9fd6a8eb71d39edc1ff4736c881975,ok,100,
+apache_camel,apache/camel,72d202e5a38b9ee4a802d257193043b7a1fc477d,72d202e5a38b9ee4a802d257193043b7a1fc477d,ok,100,
+apache_camel,apache/camel,37ada72e18efbb2f29202d14389035df929d7d95,37ada72e18efbb2f29202d14389035df929d7d95,ok,79,

@@ -1,0 +1,16 @@
+# secrets
+.env
+# inputs (download with ./get_inputs.sh)
+FlakeBench_dataset.csv
+Flakicat_dataset_with_modules.csv
+filtered_tests_with_owner_sha.csv
+idoft-pr-data.csv
+# working files
+clones/
+near_ai_cache/
+*.log
+__pycache__/
+.DS_Store
+# private notes
+EMAIL_DRAFT_TASK1.md
+task1-explained.html

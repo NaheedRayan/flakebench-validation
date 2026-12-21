@@ -1,0 +1,2 @@
+project,slug,listed_sha,resolves_to,status,tests_matched,note
+commercetools-project-sync,commercetools/commercetools-project-sync,34e043114cba91a2926f43a6e231e6b18b4e3f56,34e043114cba91a2926f43a6e231e6b18b4e3f56,exists_but_no_test_matches,0,

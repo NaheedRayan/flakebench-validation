@@ -1,0 +1,2 @@
+project,slug,listed_sha,resolves_to,status,tests_matched,note
+open-telemetry_opentelemetry-java-instrumentation,open-telemetry/opentelemetry-java-instrumentation,1d5b03d3b538d1d5e20d81e742f54129ab129d10,1d5b03d3b538d1d5e20d81e742f54129ab129d10,ok,100,

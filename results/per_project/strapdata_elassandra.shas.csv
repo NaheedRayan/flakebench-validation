@@ -1,0 +1,3 @@
+project,slug,listed_sha,resolves_to,status,tests_matched,note
+strapdata_elassandra,strapdata/elassandra,07f54c74034f29e637a36f565b426c9ee9989c49,07f54c74034f29e637a36f565b426c9ee9989c49,ok,82,
+strapdata_elassandra,strapdata/elassandra,25bc5d872bc6a5e41c3dee38fbbe0e183f6228bf,25bc5d872bc6a5e41c3dee38fbbe0e183f6228bf,ok,60,

@@ -1,0 +1,3 @@
+id,project,slug,test_name,label,status,sha,sha_source,module,path,match,similarity,given_shas_matching,n_matching_commits,note
+180,finos_symphony-wdk,finos/symphony-wdk,SendMessageIntegrationTest.sendMessageOnMessage,async wait,confirmed_via_parent_of_listed,720c786ce0224f74bc29df2d5e6c5034045540eb,parent_of_listed,workflow-bot-app,workflow-bot-app/src/test/java/com/symphony/bdk/workflow/SendMessageIntegrationTest.java,exact,1.0,,,
+113857,finos_symphony-wdk,finos/symphony-wdk,IntegrationTestConfiguration.workflowResourcesProvider,non-flaky,confirmed,1edc968b217c95abca1be617933ae96043df4682,sha_file,workflow-bot-app,workflow-bot-app/src/test/java/com/symphony/bdk/workflow/IntegrationTestConfiguration.java,body,1.0,1edc968b217c,,

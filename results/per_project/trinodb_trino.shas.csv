@@ -1,0 +1,4 @@
+project,slug,listed_sha,resolves_to,status,tests_matched,note
+trinodb_trino,trinodb/trino,f009a46eb8a955c339eac2f6277ad112011d1216,f009a46eb8a955c339eac2f6277ad112011d1216,ok,100,
+trinodb_trino,trinodb/trino,4e70e865fa9714bb6a07219de716db6b1900305b,4e70e865fa9714bb6a07219de716db6b1900305b,exists_but_no_test_matches,0,
+trinodb_trino,trinodb/trino,792ab8f64c878b14cc439973af7099426d216903,792ab8f64c878b14cc439973af7099426d216903,ok,59,

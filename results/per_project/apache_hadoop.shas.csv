@@ -1,0 +1,4 @@
+project,slug,listed_sha,resolves_to,status,tests_matched,note
+apache_hadoop,apache/hadoop,cceb68ffeaebe31c11012faa294fe027d04706a8,cceb68ffeaebe31c11012faa294fe027d04706a8,ok,102,
+apache_hadoop,apache/hadoop,5537c6b23430285ebee33c6d9b69d3ec1e9b17b1,5537c6b23430285ebee33c6d9b69d3ec1e9b17b1,ok,57,
+apache_hadoop,apache/hadoop,14cd969b6ea1898e9db6eeb9ea5292ec4558a706,14cd969b6ea1898e9db6eeb9ea5292ec4558a706,ok,100,

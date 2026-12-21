@@ -1,0 +1,2 @@
+project,slug,listed_sha,resolves_to,status,tests_matched,note
+eclipse_xtext-core,eclipse/xtext-core,0573060c99296f6017b5efe10bf0ea4386d80ef6,0573060c99296f6017b5efe10bf0ea4386d80ef6,ok,60,
