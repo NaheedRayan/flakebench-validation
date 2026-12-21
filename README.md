@@ -4,10 +4,7 @@
 
 **Result:** 8,184 of 8,574 tests (95.5%) have a verified commit, including 223 of the 280 flaky tests (79.6%). The listed SHAs are right for 95.3% of non-flaky tests but only 35.4% of flaky tests, mainly because most listed SHAs are the commits that *fixed* the flaky tests.
 
-The verified commits are submitted to FlakyLens in two pull requests:
-
-- [#4](https://github.com/UT-SE-Research/FlakyLens/pull/4): a separate file, `FlakeBench/flakebench_verified_commits.csv`
-- [#5](https://github.com/UT-SE-Research/FlakyLens/pull/5): the same values as five new columns of `FlakeBench_dataset.csv`
+The verified commits are submitted to FlakyLens in [pull request #5](https://github.com/UT-SE-Research/FlakyLens/pull/5), as five new columns of `FlakeBench_dataset.csv`: `slug, sha, module, verified_by, match`. The same values are in `results/flakebench_verified_commits.csv`.
 
 The full write-up, with every rule, edge case and number, is [TASK1_EXPLAINED.md](TASK1_EXPLAINED.md).
 
@@ -101,12 +98,12 @@ Some flaky tests almost match: FlakeBench's extraction tool changed the code (st
 | `validate_shas.py` | Task 1: finds and checks a commit for every test (sections 2–3) |
 | `verify_near_rules.py` | Rule-based check of near matches (section 4) |
 | `check_near_ai.py` | Gemini second opinion on near matches (section 4; not used for any output) |
-| `make_pr_csv.py` | Builds `flakebench_verified_commits.csv` (PR #4) from `results/task1_details.csv` and `results/near_rule_check.csv` |
+| `make_pr_csv.py` | Builds `flakebench_verified_commits.csv` from `results/task1_details.csv` and `results/near_rule_check.csv` |
 | `add_commit_columns.py` | Adds the five columns to `FlakeBench_dataset.csv` (PR #5), keeping every original byte |
 | `results/task1_details.csv` | One row per FlakeBench test (8,574): status, commit, source, path, module, match, similarity |
 | `results/sha_check.csv` | One row per listed SHA (245): ok / exists_but_no_test_matches / not_found_on_github |
 | `results/validated_tests.csv` | Task 2 CSV, exact matches only (8,131): `project/slug, sha/commit, module, test_name` |
-| `results/flakebench_verified_commits.csv` | The PR #4 file (8,184 = 8,131 + 53 `normalized`) |
+| `results/flakebench_verified_commits.csv` | All verified commits (8,184 = 8,131 + 53 `normalized`); the input to `add_commit_columns.py` |
 | `results/near_rule_check.csv`, `near_ai_check.csv` | Rule-based and AI checks of near matches |
 | `results/unverified_flaky.csv`, `no_commit_flaky.csv` | Flaky tests without a verified commit, with the closest version found |
 | `results/summary.md` | Counts |
